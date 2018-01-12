@@ -1,4 +1,4 @@
-【Phải Xem】Tinh bột nghệ ăn như thế nào thì đúng cách và hiệu quả
+# 【Phải Xem】Tinh bột nghệ ăn như thế nào thì đúng cách và hiệu quả
 Nói về chức năng và công dụng của tinh bột nghệ thì không cần bàn cãi, đây là loại thực phẩm rất tốt cho sức khỏe và sắc đẹp, lưu giữ thanh xuân cho chị em. Tuy nhiên ăn và sử dụng tinh bột nghệ như thế nào cho đúng cách và hiệu quả thì không phải chị em nào cũng am hiểu rõ.
 
 Dưới đây là những cách sử dụng tinh bột nghệ một cách dễ dàng và hiệu quả nhất.
@@ -39,4 +39,5 @@ Vì thói quen ăn uống không đầy đủ, khoa học hoặc ăn tiệm quá
 Trước khi ăn sáng, bạn hãy pha 1 muỗng tinh bột nghệ vào 250ml nước ấm. Làm tương tự như vậy vào buổi tối. Duy trì thói quen này đều đặn bạn sẽ thấy hiệu quả giảm cân đáng kể.
 
 Xem thêm nhận dạng tinh bột nghệ pha bột sắn: https://www.linkedin.com/pulse/tinh-bot-nghe-pha-san-crystal-dt/
-Link bài viết: 
+
+Link bài viết: https://github.com/Crystaldt/an-uong-tinh-bot-nghe-nhu-the-nao/wiki/Tinh-b%E1%BB%99t-ngh%E1%BB%87-%C4%83n-nh%C6%B0-th%E1%BA%BF-n%C3%A0o-th%C3%AC-%C4%91%C3%BAng-c%C3%A1ch-v%C3%A0-hi%E1%BB%87u-qu%E1%BA%A3
