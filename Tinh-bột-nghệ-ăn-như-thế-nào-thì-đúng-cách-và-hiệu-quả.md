@@ -38,6 +38,6 @@ Vì thói quen ăn uống không đầy đủ, khoa học hoặc ăn tiệm quá
 ### Đối với người giảm cân
 Trước khi ăn sáng, bạn hãy pha 1 muỗng tinh bột nghệ vào 250ml nước ấm. Làm tương tự như vậy vào buổi tối. Duy trì thói quen này đều đặn bạn sẽ thấy hiệu quả giảm cân đáng kể.
 
-Xem thêm nhận dạng tinh bột nghệ pha bột sắn: https://www.linkedin.com/pulse/tinh-bot-nghe-pha-san-crystal-dt/
+Xem thêm nhận dạng tinh bột nghệ ngâm rượu: https://www.linkedin.com/pulse/tinh-bot-nghe-ngam-ruou-crystal-dt/
 
 Link bài viết: https://github.com/Crystaldt/an-uong-tinh-bot-nghe-nhu-the-nao/wiki/Tinh-b%E1%BB%99t-ngh%E1%BB%87-%C4%83n-nh%C6%B0-th%E1%BA%BF-n%C3%A0o-th%C3%AC-%C4%91%C3%BAng-c%C3%A1ch-v%C3%A0-hi%E1%BB%87u-qu%E1%BA%A3
